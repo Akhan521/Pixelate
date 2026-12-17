@@ -8,7 +8,7 @@ More than 300 million people worldwide are colorblind, but most image editors do
 
 ---
 
-## 💭 Why We Built Pixelate
+## Why We Built Pixelate
 
 Most art tools today are not designed with accessibility in mind, especially for artists who experience color vision deficiencies (CVD). Over 300 million people worldwide live with some form of colorblindness, and yet creative tools rarely offer built-in support.
 
@@ -18,32 +18,32 @@ Our project combines empathy-driven design, technical implementation, and real-t
 
 ---
 
-## 🧠 What We Learned
+## What We Learned
 
 Throughout this project, we took on multiple technical and design challenges. Here's what we gained:
 
-### 🔧 Full-Stack Development
+### Full-Stack Development
 - Designed and implemented a desktop GUI using **PyQt6** with custom canvas tools
 - Integrated **Firebase (Firestore + Auth)** for secure login and persistent gallery storage
 - Used local storage and `.pix` custom format for fast, user-friendly saving/loading
 
-### 🎨 Inclusive Design
+### Inclusive Design
 - Researched and implemented **real-time smart filters** for Protanopia, Deuteranopia, and Tritanopia
 - Built a **color approximation tool** that clearly affirms what colors are being used, for greater artistic confidence
 - Crafted UI components to ensure contrast and usability for all users
 
-### 🤖 AI Integration
+### AI Integration
 - Designed an **AI Assistant (Pixi)** that helps users generate pixel-art ideas and troubleshoot common questions
 - Built a natural, conversational interface using prompts tailored for artists
 
-### 📸 UX & Community
+### UX & Community
 - Developed a **custom gallery** where users can upload and share their work
 - Implemented real-time **like/unlike features**, tracked by user account
 - Focused on making the app feel fun, encouraging, and easy to use for all skill levels
 
 ---
 
-## 🚀 Features at a Glance
+## Features at a Glance
 
 | Feature | Description |
 |--------|-------------|
@@ -57,7 +57,7 @@ Throughout this project, we took on multiple technical and design challenges. He
 
 ---
 
-## 🌟 Pixelate in Action
+## Pixelate in Action
 
 <div align="center">
   
@@ -69,11 +69,11 @@ https://github.com/user-attachments/assets/4ced2f19-67f5-4b88-869e-ff139be8dd83
 
 ---
 
-## 🛠 Installation & Usage
+## Installation & Usage
 
 You can run Pixelate locally on your machine by following these simple steps:
 
-### ✅ Prerequisites
+### Prerequisites
 - **Python 3.8 or higher**  
   → [Download Python](https://www.python.org/downloads/)
 - **Git**  
@@ -81,7 +81,7 @@ You can run Pixelate locally on your machine by following these simple steps:
 
 ---
 
-### 💻 Setup Instructions
+### Setup Instructions
 
 0. **Open Your Terminal**  
    - On **Windows**: Search for "PowerShell" or "Command Prompt" in the Start Menu.
@@ -116,7 +116,7 @@ You can run Pixelate locally on your machine by following these simple steps:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```bash
 📁 Pixelate/
 ├── app/                            # Main PyQt6 application
@@ -135,7 +135,7 @@ You can run Pixelate locally on your machine by following these simple steps:
 
 ---
 
-## 💡 Reflections
+## Reflections
 
 This project was about building with purpose. From the very beginning, not only did we ask ourselves *“how can we make pixel art?”* but more importantly, *“who are we making it for?”*.
 
@@ -159,7 +159,7 @@ But the biggest win wasn’t technical, it was learning how to **build for other
 
 ---
 
-## 📚 Acknowledgements
+## Acknowledgements
 
 The following resources were very beneficial and insightful during our development of *Pixelate*, so we acknowledge them here:
 - Tecson, Gerald & Calanda, Fredilyn & Cayabyab, Gerald & Reyes Jr, Felizardo. (2017). Covisance: A Real Time Mobile Recolorization Tool for Aiding Color Vision Deficient Users Utilizing D-15 Color Arrangement Test.
@@ -172,7 +172,7 @@ The following resources were very beneficial and insightful during our developme
 
 ---
 
-## ⭐ Support Us
+## Support Us
 
 If you found this project helpful, interesting, or inspiring, feel free to ⭐ the repository! 
 
