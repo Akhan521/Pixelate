@@ -1,11 +1,10 @@
-# ![pixelate-logo](https://github.com/user-attachments/assets/406abdbe-6fc0-496f-95fd-e087c12b16ca) Pixelate: An Inclusive Pixel-Art Platform
+# ![pixelate-logo](https://github.com/user-attachments/assets/406abdbe-6fc0-496f-95fd-e087c12b16ca) Pixelate
 
-Built by: [Aamir Khan](https://github.com/Akhan521), [Abdi Nava](https://github.com/abdinava), [Alexis Manalastas](https://github.com/amana032)
+A pixel-art editor built for artists who are colorblind.
 
+## What is Pixelate?
 
-## 🎨 What is Pixelate?
-
-Pixelate is an inclusive pixel-art sprite editor, designed to help colorblind artists create art through its thoughtful, accessibility features. Existing image editing tools on the market do not offer tailored support for color-vision deficienct users, which make up more than 300 million people worldwide. Pixelate addresses this issue by offering tools such as an AI conversational assistant, smart color-vision filters, and color-approximation tools tailored to the three most common types of colorblindness: protanopia, deuteranopia, and tritanopia. Additionally, we foster community engagement through our custom gallery feature. It is with great pleasure and enthusiasm that we introduce to you, Pixelate!
+More than 300 million people worldwide are colorblind, but most image editors do little to help them. Pixelate is a desktop pixel-art editor with color-vision filters and color-approximation tools for the three most common types (protanopia, deuteranopia and tritanopia). It also has Pixi, an AI assistant you can ask for drawing ideas and feedback, and a public gallery where people can share their work.
 
 ---
 
@@ -157,19 +156,6 @@ Along the way, we leveled up our technical skills in:
 - Integrating AI in ways that feel human and helpful
 
 But the biggest win wasn’t technical, it was learning how to **build for others**. We’re proud of what we created, and even prouder of the intention, thoughtfulness, and inclusivity we poured into every line of code.
-
----
-
-## 👥 Get to Know Us
-
-- **Aamir Khan**  
-  💼 [LinkedIn](https://www.linkedin.com/in/aamir-khan-aak521/) | 💻 [GitHub](https://github.com/Akhan521) | 🌐 [Portfolio](https://aamir-khans-portfolio.vercel.app/)
-
-- **Abdi Nava**  
-  💼 [LinkedIn](https://www.linkedin.com/in/abdinava/) | 💻 [GitHub](https://github.com/abdinava)
-
-- **Alexis Manalastas**  
-  💻 [GitHub](https://github.com/amana032)
 
 ---
 
