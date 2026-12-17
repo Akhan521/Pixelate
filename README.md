@@ -47,13 +47,13 @@ Throughout this project, we took on multiple technical and design challenges. He
 
 | Feature | Description |
 |--------|-------------|
-| 🖌️ Pixel Editor | Draw and edit pixel art in a responsive canvas |
-| 🧠 AI Assistant | Chat with Pixi, your AI assistant, to get drawing ideas or help |
-| 🌍 Colorblind Filters | Modify how your art looks for better color distinguishability |
-| 🎯 Color Approximator | Approximates colors used with great accuracy |
-| 💾 Custom Format | Save your art as a `.pix` file with color metadata |
-| 🖼️ Public Gallery | Upload, view, like, and share pixel art with others |
-| 🔐 Secure Login | Firebase Authentication with persistent sessions |
+| Pixel Editor | Draw and edit pixel art in a responsive canvas |
+| AI Assistant | Chat with Pixi, your AI assistant, to get drawing ideas or help |
+| Colorblind Filters | Modify how your art looks for better color distinguishability |
+| Color Approximator | Approximates colors used with great accuracy |
+| Custom Format | Save your art as a `.pix` file with color metadata |
+| Public Gallery | Upload, view, like, and share pixel art with others |
+| Secure Login | Firebase Authentication with persistent sessions |
 
 ---
 
@@ -112,7 +112,7 @@ You can run Pixelate locally on your machine by following these simple steps:
     python app/main.py
     ```
 
-5. 🎉 That’s it! Pixelate should launch, and you’re ready to start creating accessible pixel art!
+5. That’s it! Pixelate should launch, and you’re ready to start creating accessible pixel art!
 
 ---
 
@@ -174,7 +174,7 @@ The following resources were very beneficial and insightful during our developme
 
 ## Support Us
 
-If you found this project helpful, interesting, or inspiring, feel free to ⭐ the repository! 
+If you found this project helpful, interesting, or inspiring, feel free to star the repository! 
 
 We’d love to hear your feedback or ideas, so reach out anytime!
 
