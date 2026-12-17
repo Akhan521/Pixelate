@@ -12,9 +12,9 @@ More than 300 million people worldwide are colorblind, but most image editors do
 
 Most art tools today are not designed with accessibility in mind, especially for artists who experience color vision deficiencies (CVD). Over 300 million people worldwide live with some form of colorblindness, and yet creative tools rarely offer built-in support.
 
-**Pixelate** was born out of our desire to change that. We wanted to build something that empowered *every* artist to express themselves, regardless of how they see color.
+We built **Pixelate** to change that. We wanted every artist to be able to make pixel art, however they see color.
 
-Our project combines empathy-driven design, technical implementation, and real-time AI assistance to deliver an inclusive pixel-art experience, where accessibility isn't an afterthought but a core feature.
+We designed every feature around accessibility, from the color filters to the AI assistant.
 
 ---
 
@@ -29,7 +29,7 @@ Throughout this project, we took on multiple technical and design challenges. He
 
 ### Inclusive Design
 - Researched and implemented **real-time smart filters** for Protanopia, Deuteranopia, and Tritanopia
-- Built a **color approximation tool** that clearly affirms what colors are being used, for greater artistic confidence
+- Built a **color approximation tool** that tells you which colors you're using, so you can draw with more confidence
 - Crafted UI components to ensure contrast and usability for all users
 
 ### AI Integration
@@ -50,7 +50,7 @@ Throughout this project, we took on multiple technical and design challenges. He
 | Pixel Editor | Draw and edit pixel art in a responsive canvas |
 | AI Assistant | Chat with Pixi, your AI assistant, to get drawing ideas or help |
 | Colorblind Filters | Modify how your art looks for better color distinguishability |
-| Color Approximator | Approximates colors used with great accuracy |
+| Color Approximator | Tells you which colors you're using |
 | Custom Format | Save your art as a `.pix` file with color metadata |
 | Public Gallery | Upload, view, like, and share pixel art with others |
 | Secure Login | Firebase Authentication with persistent sessions |
@@ -146,22 +146,22 @@ Pixelate challenged us to think beyond just features and functionality:
 - **How do you keep interfaces inclusive without adding complexity?**
 - **How can we use AI to assist without overwhelming?**
 
-These questions guided every design decision, from the smart color-vision filters to our AI assistant and custom gallery. We learned that **great design isn't just smart, it's empathetic.**
+These questions guided every design decision, from the color-vision filters to our AI assistant and custom gallery.
 
 Along the way, we leveled up our technical skills in:
-- End-to-End full-stack development with PyQt6 and FastAPI
+- Full-stack development with PyQt6 and FastAPI
 - Real-time filtering and image processing
 - Firebase integration for authentication and cloud sync
-- Designing modular systems and scalable architecture
+- Designing modular systems
 - Integrating AI in ways that feel human and helpful
 
-But the biggest win wasn’t technical, it was learning how to **build for others**. We’re proud of what we created, and even prouder of the intention, thoughtfulness, and inclusivity we poured into every line of code.
+The biggest thing we learned was how to **build for other people**, and we're proud of how Pixelate turned out.
 
 ---
 
 ## Acknowledgements
 
-The following resources were very beneficial and insightful during our development of *Pixelate*, so we acknowledge them here:
+These resources helped us a lot while building *Pixelate*:
 - Tecson, Gerald & Calanda, Fredilyn & Cayabyab, Gerald & Reyes Jr, Felizardo. (2017). Covisance: A Real Time Mobile Recolorization Tool for Aiding Color Vision Deficient Users Utilizing D-15 Color Arrangement Test.
 - Swathi, Baswaraju and Vishal Roshan. “Color Blindness Algorithm Comparison for Developing an Android Application.” (2020).
 - Burtsev, S.V., and Ye.P. Kuzmin. "An Efficient Flood-Filling Algorithm." Computers & Graphics, vol. 17, no. 5, 1993, pp. 549-561.
@@ -176,6 +176,5 @@ The following resources were very beneficial and insightful during our developme
 
 If you found this project helpful, interesting, or inspiring, feel free to star the repository! 
 
-We’d love to hear your feedback or ideas, so reach out anytime!
 
 
